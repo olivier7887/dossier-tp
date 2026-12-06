@@ -1,3 +1,5 @@
+> **Le Dossier TP a déménagé dans la Plateforme technique** : https://isr-maintenance.github.io/plateforme/apps/dossier-tp/ (code dans le dépôt isr-maintenance/plateforme, dossiers `apps/` et `apps-script/`). Cette adresse renvoie vers la nouvelle en emportant les données du navigateur. La dernière version autonome (pour une autre école) est la branche `autonome-2026-12`.
+
 # Dossier TP – Institut Saint-Roch
 
 App de travaux pratiques en électricité pour les 3Pélec : schéma de principe, unifilaire (façon Trikker), schéma de câblage sur la planche, bon de commande avec catalogue Niko, outillage, mode opératoire et fiches.
